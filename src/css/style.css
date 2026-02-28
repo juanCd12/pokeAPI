@@ -1,0 +1,54 @@
+/* estilos básicos para el PokeDesk */
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+header {
+  background: #ef5350;
+  color: white;
+  padding: 1rem 0;
+}
+.search-container {
+  margin: 2rem 0;
+}
+input[type="text"] {
+  padding: 0.5rem;
+  width: 200px;
+  font-size: 1rem;
+}
+button {
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  background: #66bb6a;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+button:hover {
+  background: #4caf50;
+}
+.pokemon-card {
+  margin: 1rem auto;
+  padding: 1rem;
+  width: 320px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.pokemon-card img {
+  max-width: 150px;
+}
+.pokemon-card h2 {
+  margin: 0.5rem 0;
+}
+.pokemon-card ul {
+  list-style: none;
+  padding: 0;
+}
+.pokemon-card li {
+  text-align: left;
+  margin: 0.3rem 0;
+}

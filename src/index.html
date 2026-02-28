@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PokeDesk</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <header>
+        <h1>PokeDesk</h1>
+        <p>Busca un Pokémon por nombre o id y descubre sus datos.</p>
+    </header>
+    <main>
+        <div class="search-container">
+            <input type="text" id="query" placeholder="e.g. pikachu or 25" />
+            <button id="searchBtn">Buscar</button>
+        </div>
+        <div id="result" class="pokemon-card"></div>
+    </main>
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>
